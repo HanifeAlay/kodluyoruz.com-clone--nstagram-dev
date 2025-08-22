@@ -1,0 +1,84 @@
+::placeholder{
+  text-align: center;
+  font-size: 14px;
+  color: gray;
+  background-position: 40%;
+  background-size: 6%;
+}
+.postuserfont {
+  font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 15px;
+  color: black;
+}
+
+
+.storyphoto {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid rgb(238, 39, 82);
+  margin-right: 7px;
+}
+
+.storytext {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 12px;
+  color: black;
+}
+
+.rightpanellinks {
+  text-decoration: none;
+  color: lightgrey;
+}
+
+.rightpanellinks:hover {
+  text-decoration: none;
+  color: lightgrey;
+}
+body {
+  padding-top: 54px;
+}
+.navbar {
+  height: 54px;
+  background-color: #fff !important;
+}
+.logo {
+  margin-left: 192px;
+}
+
+/* Story Satırı */
+.card-body.stories{
+  display:flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 12px;
+}
+.story-item{
+  flex: 0 0 auto;
+  width: 72px;
+  text-align: center;
+}
+
+.card.storyphoto{
+  width: 60px !important;
+  height: 60px !important;
+  max-width: none !important;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #dbdbdb;
+  display: block;
+}
+.storytext{
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+.logo-text{
+   font-family: 'Billabong', cursive;
+  font-size: 35px;
+}
